@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Hello, I'm Morteza
 
-<!--
-**leoth16th/leoth16th** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔍 Bug Bounty Hunter in training  
+💻 Python enthusiast building security tools  
+📚 Self-taught, TryHackMe top 10%, PortSwigger trainee  
+🌍 From Iran, hacking for impact
 
-Here are some ideas to get you started:
+## 🔧 What I'm Learning
+- Web app vulnerabilities (XSS, SQLi, IDOR)  
+- API security testing  
+- Recon & automation with Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 Goals
+- First bug bounty by end of 2025  
+- $1K/month ethical hacking income  
+- Nomad visa & remote cyber career
+
+## 🛠 Tools I Use
+Kali · Burp Suite · Python · Git · Nmap · SQLMap · Bash · Postman · OWASP ZAP
+
+📫 Reach me: [LinkedIn](https://www.linkedin.com/in/morteza-moslemy-44b50a210)
